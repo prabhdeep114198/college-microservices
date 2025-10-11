@@ -1,13 +1,11 @@
-package com.college.Faculty_Service;
+package com.college.facultyservice;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 
 @SpringBootApplication
 public class FacultyServiceApplication {
-
-	public static void main(String[] args) {
-		SpringApplication.run(FacultyServiceApplication.class, args);
-	}
-
+    public static void main(String[] args) {
+        SpringApplication.run(FacultyServiceApplication.class, args);
+    }
 }
